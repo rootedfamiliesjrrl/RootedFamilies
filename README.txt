@@ -15,7 +15,7 @@ gallery-05.jpg
 There is NO images folder in this version.
 
 Gallery: 5 photos total.
-WhatsApp: 551-552-2552
+WhatsApp: 862-800-4313
 Email: rootedfamiliesjrrl@gmail.com
 Instagram: @rootedfamilies_jrrl
 Session price: $100/hour
